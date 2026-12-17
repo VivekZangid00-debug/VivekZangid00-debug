@@ -1,109 +1,15 @@
-\<!-- ═══════════════════════════════════════════════ -->
 
-\<!--                 PROFILE HEADER                -->
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/webdev_syntex/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vivek-zangid-9844b5237) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Vivek) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vivekzangid00@gmail.com) 
 
-\<!-- ═══════════════════════════════════════════════ -->
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&text=VIVEK%20JANGID&fontSize=65&fontColor=00E5FF&stroke=00E5FF&strokeWidth=1&animation=fadeIn&desc=Building%20Digital%20Experiences&descSize=18&descAlignY=70&color=0:050816,100:101B35](https://capsule-render.vercel.app/api?type=venom\&height=220\&text=VIVEK%20JANGID\&fontSize=65\&fontColor=00E5FF\&stroke=00E5FF\&strokeWidth=1\&animation=fadeIn\&desc=Building%20Digital%20Experiences\&descSize=18\&descAlignY=70\&color=0:050816,100:101B35)" width="100%"/>
-
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Full+Stack+Web+Developer;Creative+Problem+Solver;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=21\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=Frontend+Developer;Full+Stack+Web+Developer;Creative+Problem+Solver;Always+Learning+Something+New)" />
-\</a>
-
-\<br/>
-
-\<a href="[https://github.com/VivekZangid00-debug](https://github.com/VivekZangid00-debug)">
-\<img src="[https://img.shields.io/badge/GitHub-VivekZangid00--debug-111827?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-VivekZangid00--debug-111827?style=flat-square\&logo=github\&logoColor=white)"/>
-\</a>
-\<img src="[https://img.shields.io/badge/Location-Rajasthan%2C%20India-111827?style=flat-square&logo=googlemaps&logoColor=00E5FF](https://img.shields.io/badge/Location-Rajasthan%2C%20India-111827?style=flat-square\&logo=googlemaps\&logoColor=00E5FF)"/>
-\<img src="[https://komarev.com/ghpvc/?username=VivekZangid00-debug&style=flat-square&color=00E5FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=VivekZangid00-debug\&style=flat-square\&color=00E5FF\&label=PROFILE+VIEWS)"/>
-
-\</div>
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5&?logo=cloudbees&logoColor=white&style=for-the-badge) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=VivekZangid00-debug&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=VivekZangid00-debug&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=VivekZangid00-debug&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=VivekZangid00-debug&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## `01 / ABOUT ME`
-
-```js
-const vivek = {
-    name: "Vivek Jangid",
-    role: "Web Developer",
-    location: "Rajasthan, India",
-    interests: [
-        "Frontend Development",
-        "Full Stack Development",
-        "UI/UX Design",
-        "Creative Technology"
-    ],
-    currentlyLearning: ["React.js", "Node.js", "MongoDB"],
-    motto: "Code. Create. Innovate."
-};
-```
-
-I build responsive websites and digital experiences with a focus on clean design, functionality and user experience.
-
----
-
-## `02 / TECH STACK`
-
-\<div align="center">
-
-**FRONTEND**
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,vite\&theme=dark)" />
-
-**BACKEND & DATABASE**
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase,firebase&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase,firebase\&theme=dark)" />
-
-**LANGUAGES**
-
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python\&theme=dark)" />
-
-**TOOLS & DESIGN**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,ps,canva,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,ps,canva,postman\&theme=dark)" />
-
-\</div>
-
----
-
-## `03 / GITHUB ANALYTICS`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=VivekZangid00-debug&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=VivekZangid00-debug\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&icon_color=00E5FF\&text_color=FFFFFF\&rank_icon=github)"/>
-
-\<img width="49%" src="[https://streak-stats.demolab.com?user=VivekZangid00-debug&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=888888](https://streak-stats.demolab.com?user=VivekZangid00-debug\&hide_border=true\&background=0D1117\&ring=00E5FF\&fire=00E5FF\&currStreakLabel=00E5FF\&sideLabels=FFFFFF\&dates=888888)"/>
-
-\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VivekZangid00-debug&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=VivekZangid00-debug\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&text_color=FFFFFF)"/>
-
-\</div>
-
----
-
-## `04 / CONTRIBUTION GRAPH`
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=VivekZangid00-debug&bg_color=0D1117&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=VivekZangid00-debug\&bg_color=0D1117\&color=00E5FF\&line=00E5FF\&point=FFFFFF\&area=true\&hide_border=true)" width="100%"/>
-
-\</div>
-
----
-
-## `05 / CONNECT WITH ME`
-
-\<div align="center">
-
-\<a href="[https://instagram.com/webdev_syntex](https://instagram.com/webdev_syntex)"> \<img src="[https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F](https://img.shields.io/badge/Instagram-111827?style=for-the-badge\&logo=instagram\&logoColor=E4405F)"/> \</a> \<a href="[https://linkedin.com/in/vivek-zangid-9844b5237](https://linkedin.com/in/vivek-zangid-9844b5237)"> \<img src="[https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)"/> \</a> \<a href="[https://mastodon.social/@Vivek](https://mastodon.social/@Vivek)"> \<img src="[https://img.shields.io/badge/Mastodon-111827?style=for-the-badge&logo=mastodon&logoColor=6364FF](https://img.shields.io/badge/Mastodon-111827?style=for-the-badge\&logo=mastodon\&logoColor=6364FF)"/> \</a> \<a href="mailto\:vivekzangid00\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-111827?style=for-the-badge\&logo=gmail\&logoColor=EA4335)"/> \</a>
-
-\<br/>\<br/>
-
-### `Let's build something extraordinary.`
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,100:00E5FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,100:00E5FF\&height=100\&section=footer)"/>
-
-\</div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
